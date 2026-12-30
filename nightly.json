@@ -1,0 +1,39 @@
+{
+ "updated": "2026-12-30",
+ "unit": "microseconds",
+ "nights": [
+  {
+   "date": "2026-12-30",
+   "median": 3.83,
+   "p99": 4.23,
+   "p999": 4.45,
+   "p9999": 4.6,
+   "worst": 14.74,
+   "switch": 1.92,
+   "lost": 0,
+   "missing": 0,
+   "smi": 0,
+   "multicast": {
+    "median": 3.85,
+    "p99": 4.26,
+    "p999": 4.48,
+    "p9999": 4.63,
+    "worst": 30.51,
+    "switch": 1.92,
+    "lost": 0,
+    "missing": 0
+   },
+   "one_feed_failing": {
+    "median": 3.85,
+    "p99": 4.27,
+    "p999": 4.49,
+    "p9999": 4.64,
+    "worst": 4.82,
+    "switch": 1.92,
+    "lost": 0,
+    "missing": 0
+   },
+   "flag": ""
+  }
+ ]
+}
