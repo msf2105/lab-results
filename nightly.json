@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "unit": "microseconds",
  "nights": [
   {
@@ -96,6 +96,39 @@
     "p9999": 5.22,
     "worst": 6.36,
     "switch": 1.93,
+    "lost": 0,
+    "missing": 0
+   },
+   "flag": ""
+  },
+  {
+   "date": "2027-01-02",
+   "median": 3.85,
+   "p99": 4.29,
+   "p999": 4.63,
+   "p9999": 5.32,
+   "worst": 8.56,
+   "switch": 1.92,
+   "lost": 0,
+   "missing": 0,
+   "smi": 0,
+   "multicast": {
+    "median": 3.85,
+    "p99": 4.35,
+    "p999": 4.68,
+    "p9999": 5.32,
+    "worst": 28.76,
+    "switch": 1.92,
+    "lost": 0,
+    "missing": 0
+   },
+   "one_feed_failing": {
+    "median": 3.86,
+    "p99": 4.31,
+    "p999": 4.58,
+    "p9999": 5.19,
+    "worst": 6.16,
+    "switch": 1.92,
     "lost": 0,
     "missing": 0
    },
